@@ -1,0 +1,4 @@
+let place = "东门"
+block tag(c) { quote(place) + c.place }
+emit tag(Field) to studio
+emit tag(Web) to phone

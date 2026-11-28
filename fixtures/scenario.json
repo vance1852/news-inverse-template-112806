@@ -1,0 +1,66 @@
+{
+  "place": "东门",
+  "instances": {
+    "Field": {
+      "place": "东门",
+      "id": "f1"
+    },
+    "Web": {
+      "place": "东门",
+      "id": "w1"
+    }
+  },
+  "positions": [
+    {
+      "text": "📰“东门”东门",
+      "view": "studio",
+      "rev": 1
+    },
+    {
+      "text": "“东门”东门",
+      "view": "phone",
+      "rev": 1
+    }
+  ],
+  "edits": [
+    {
+      "view": "studio",
+      "span": [
+        6,
+        8
+      ],
+      "text": "南门",
+      "base": 1
+    },
+    {
+      "view": "phone",
+      "span": [
+        4,
+        6
+      ],
+      "text": "北门",
+      "base": 1
+    }
+  ],
+  "targets": {
+    "studio": "partial",
+    "phone": "group"
+  },
+  "receipts": [
+    [
+      "studio",
+      2,
+      "shown"
+    ],
+    [
+      "phone",
+      2,
+      "queued"
+    ],
+    [
+      "phone",
+      3,
+      "shown"
+    ]
+  ]
+}
