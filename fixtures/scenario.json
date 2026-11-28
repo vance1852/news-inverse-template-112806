@@ -62,5 +62,25 @@
       3,
       "shown"
     ]
+  ],
+  "issuedVersions": [
+    {
+      "view": "studio",
+      "rev": 1,
+      "instance": "f1",
+      "shownText": "📰“东门”东门"
+    },
+    {
+      "view": "phone",
+      "rev": 1,
+      "instance": "w1",
+      "shownText": "“东门”东门"
+    },
+    {
+      "view": "phone",
+      "rev": 3,
+      "instance": "w1",
+      "shownText": "快讯 “东门”东门"
+    }
   ]
 }
